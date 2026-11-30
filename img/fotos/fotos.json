@@ -1,0 +1,282 @@
+[
+ {
+  "nombre": "alpendre-salon",
+  "origen": "2025_09_Apartamentos-Rurales-Veredas-_-Oscos-46.jpg",
+  "apto": "alpendre",
+  "estancia": "salon",
+  "alt": "El salón de El Alpendre: sofá naranja, la pared de pizarra vista con su balda de cerámica y las ventanas de madera con contraventanas",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-salon-2",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos147.jpeg",
+  "apto": "alpendre",
+  "estancia": "salon",
+  "alt": "El salón de El Alpendre bajo las vigas de madera, con el sofá cama y la luz de la tarde en la pared",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-pizarra",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos139.jpeg",
+  "apto": "alpendre",
+  "estancia": "salon",
+  "alt": "La pared de piedra y pizarra del salón de El Alpendre, con una balda de jarras y cuencos de barro",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-cocina",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos143.jpeg",
+  "apto": "alpendre",
+  "estancia": "salon",
+  "alt": "La cocina de El Alpendre: muebles de madera, placa, campana, microondas y nevera",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-cocina-2",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos36-1.jpeg",
+  "apto": "alpendre",
+  "estancia": "salon",
+  "alt": "La cocina de El Alpendre con la mesa de madera y la lámpara de forja",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-dormitorio",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos145.jpeg",
+  "apto": "alpendre",
+  "estancia": "dormitorios",
+  "alt": "Un dormitorio de El Alpendre: cama doble con cabecero de madera curvo y el armario tallado",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-dormitorio-b",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos149.jpeg",
+  "apto": "alpendre",
+  "estancia": "dormitorios",
+  "alt": "El mismo dormitorio, con la ventana de contraventanas sobre el radiador",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-dormitorio-2",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos150.jpeg",
+  "apto": "alpendre",
+  "estancia": "dormitorios",
+  "alt": "El otro dormitorio de El Alpendre: cama doble con cabecero recto de madera y la ventana pequeña abierta",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-dormitorio-2b",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos25.jpeg",
+  "apto": "alpendre",
+  "estancia": "dormitorios",
+  "alt": "El segundo dormitorio, con la contraventana de madera abierta",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ },
+ {
+  "nombre": "alpendre-bano",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos30.jpeg",
+  "apto": "alpendre",
+  "estancia": "bano",
+  "alt": "El baño de El Alpendre: ducha de mampara curva e inodoro, con azulejo blanco",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   640,
+   1024,
+   1200
+  ]
+ },
+ {
+  "nombre": "alpendre-bano-2",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos24-1.jpeg",
+  "apto": "alpendre",
+  "estancia": "bano",
+  "alt": "El lavabo de El Alpendre con el mueble de madera y el espejo",
+  "ancho": 1200,
+  "alto": 1600,
+  "anchos": [
+   640,
+   1024,
+   1200
+  ]
+ },
+ {
+  "nombre": "madriguera-ventanal",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos14.jpeg",
+  "apto": "madriguera",
+  "estancia": "vistas",
+  "alt": "El ventanal en esquina de La Madriguera, con dos jarrones blancos de espiral en el alféizar y el monte de bosque enfrente",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "madriguera-comedor",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos11.jpeg",
+  "apto": "madriguera",
+  "estancia": "salon",
+  "alt": "La mesa de comer de La Madriguera junto al ventanal de madera abierto al valle",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "madriguera-salon",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos13.jpeg",
+  "apto": "madriguera",
+  "estancia": "salon",
+  "alt": "El salón de La Madriguera: sofá rojo, alfombra de rayas, la mesa y el ventanal bajo las vigas",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "madriguera-cocina",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos8.jpeg",
+  "apto": "madriguera",
+  "estancia": "salon",
+  "alt": "La cocina de madera de La Madriguera y la mesa junto a la ventana",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "madriguera-dormitorio",
+  "origen": "2025_09_Apartamentos-Veredas-_-Oscos9.jpeg",
+  "apto": "madriguera",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio de La Madriguera: cama doble contra la pared de piedra vista y el armario de madera",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "placa-alpendre",
+  "origen": "2025_09_7735effc09fa41f1b936acaaaf4dfebd.jpg",
+  "apto": "alpendre",
+  "estancia": "placa",
+  "alt": "La placa de madera tallada «El Alpendre», con herramientas talladas a los lados, en la pared de pizarra",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "placa-madriguera",
+  "origen": "2025_09_e742db2d8b554afbbe4ca182db07cf69.jpg",
+  "apto": "madriguera",
+  "estancia": "placa",
+  "alt": "La placa de madera tallada «La Madriguera», con dos conejos tallados, sobre la piedra",
+  "ancho": 1599,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1599
+  ]
+ },
+ {
+  "nombre": "casa-recepcion",
+  "origen": "2025_10_contacto_veredas_santalla3.jpeg",
+  "apto": "casa",
+  "estancia": "dentro",
+  "alt": "La recepción: el letrero tallado «Apartamentos Rurales Veredas» sobre un mueble de madera con platos de cerámica",
+  "ancho": 1320,
+  "alto": 1240,
+  "anchos": [
+   640,
+   1024,
+   1320
+  ]
+ },
+ {
+  "nombre": "entorno-rio",
+  "origen": "2025_09_Apartamentos-Rurales-Veredas-_-Oscos-82.jpg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "Un río de Los Oscos baja entre rocas de pizarra y helechos",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   640,
+   1024,
+   1600
+  ]
+ }
+]

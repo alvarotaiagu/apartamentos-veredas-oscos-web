@@ -1,0 +1,28 @@
+<!-- ============ cabecera fija: el logo, la navegación y «Ver fechas». Transparente sobre el cielo de la portada; sobre el
+     resto, el tono del cielo del tramo que tiene debajo (día, tarde, anochecer…): la «capa» que cambia con la página. ============ -->
+<header class="cab" id="cab" data-tono="arriba">
+  <div class="cab__in">
+    <a class="marca" href="./" aria-label="Apartamentos Rurales Veredas, a la portada"><img class="marca__logo" src="marca/logo.png" width="210" height="160" alt=""></a>
+    <nav class="cab__nav" aria-label="Principal">
+      <a href="#casa">La casa</a>
+      <a href="#apartamentos">Apartamentos</a>
+      <a href="#lugar">Del monte al mar</a>
+      <a href="#plan">¿Monte o mar?</a>
+      <a href="#contacto">Cómo llegar</a>
+    </nav>
+    <a class="btn btn--marca cab__reservar" href="#reservar">Ver fechas</a>
+    <button class="cab__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil"><span class="vh">Menú</span><i></i><i></i></button>
+  </div>
+  <div class="menu-movil" id="menu-movil" aria-hidden="true">
+    <nav aria-label="Menú">
+      <a href="#casa">La casa</a>
+      <a href="#apartamentos">El Alpendre y La Madriguera</a>
+      <a href="#equipamiento">Lo que tienen y las condiciones</a>
+      <a href="#lugar">Del monte al mar</a>
+      <a href="#plan">¿Monte o mar?</a>
+      <a href="#reservar">Ver fechas</a>
+      <a href="#contacto">Cómo llegar</a>
+    </nav>
+    <p class="menu-movil__tel"><!--menu-contacto--></p>
+  </div>
+</header>

@@ -1,0 +1,117 @@
+{
+ "lat": 43.259379,
+ "lon": -7.025242,
+ "kx": 81069.77,
+ "kz": 110950,
+ "mapa": {
+  "x0": -14200.0,
+  "x1": 3600.0,
+  "z0": -35400.0,
+  "z1": 2400.0,
+  "w": 1000,
+  "h": 2122,
+  "archivos": {
+   "alta": "mapa.webp",
+   "baja": "mapa-600.webp"
+  }
+ },
+ "lugares": [
+  {
+   "nombre": "Santalla",
+   "tipo": "pueblo",
+   "lat": 43.48527,
+   "lon": -7.08476,
+   "osm": "node/1830042083"
+  },
+  {
+   "nombre": "Taramundi",
+   "tipo": "pueblo",
+   "lat": 43.36057,
+   "lon": -7.10882,
+   "osm": "node/189180964"
+  },
+  {
+   "nombre": "Vegadeo",
+   "tipo": "villa",
+   "lat": 43.46433,
+   "lon": -7.04986,
+   "osm": "node/59227002"
+  },
+  {
+   "nombre": "Castropol",
+   "tipo": "villa",
+   "lat": 43.52766,
+   "lon": -7.03005,
+   "osm": "node/59170571"
+  },
+  {
+   "nombre": "Ribadeo",
+   "tipo": "villa",
+   "lat": 43.53616,
+   "lon": -7.04368,
+   "osm": "node/127766530"
+  },
+  {
+   "nombre": "Ría del Eo",
+   "tipo": "agua",
+   "lat": 43.49378,
+   "lon": -7.0466,
+   "osm": "way/259612236"
+  },
+  {
+   "nombre": "Mar Cantábrico",
+   "tipo": "mar",
+   "lat": 43.6,
+   "lon": -7.08,
+   "osm": "relation/4674330"
+  }
+ ],
+ "tramos": [
+  {
+   "nombre": "El monte",
+   "desde": 0.0,
+   "hasta": 13.4,
+   "cotaMax": 903,
+   "cotaMin": 523,
+   "texto": "Sale de Santalla hacia el norte por la AS-27, entre prados y bosque, y sube por Los Oscos hasta el alto de A Garganta."
+  },
+  {
+   "nombre": "Bajando al Eo",
+   "desde": 13.4,
+   "hasta": 31.3,
+   "cotaMax": 872,
+   "cotaMin": 4,
+   "texto": "Por la AS-11, de valle en valle, baja hasta Vegadeo, donde el río Eo se hace ría."
+  },
+  {
+   "nombre": "La ría",
+   "desde": 31.3,
+   "hasta": 41.3,
+   "cotaMax": 44,
+   "cotaMin": 3,
+   "texto": "Cruza el Eo en Ponte de Porto, entra en Galicia y sigue la orilla de la ría, con Castropol enfrente, hasta Ribadeo."
+  },
+  {
+   "nombre": "La costa",
+   "desde": 41.3,
+   "hasta": 51.0,
+   "cotaMax": 60,
+   "cotaMin": 14,
+   "texto": "Por la costa de Ribadeo, entre prados que se asoman al Cantábrico, hasta la bajada a la Playa de las Catedrales."
+  }
+ ],
+ "rotuloReserva": [
+  -7.21382,
+  43.4845
+ ],
+ "fases": {
+  "casa": 0.07,
+  "alto": 0.17,
+  "limite": 0.27,
+  "sigue": 0.34,
+  "llega": 0.93
+ },
+ "pesoLigeraMB": 2.6,
+ "fuente": "scripts/lugar-datos.py",
+ "fecha": "2026-11-30"
+}

@@ -1,0 +1,11 @@
+{
+ "ancho": 1020,
+ "alto": 768,
+ "anchos": [
+  640,
+  1020
+ ],
+ "color_letras": "#F6E4EF",
+ "cielo_mediana": "#9A6B9C",
+ "tapado_medio": 0.237
+}

@@ -1,0 +1,66 @@
+{
+ "_fuente": "ref/DATOS-VEREDAS.md (su web, Turismo Asturias), leído el 2026-11-30. Lo que no está aquí va «por confirmar».",
+ "nombre": "Apartamentos Rurales Veredas",
+ "registro": "AR0849",
+ "titular": "[titular por confirmar]",
+ "nif": "[NIF por confirmar]",
+ "lugar": { "calle": "A Rúa", "cp": "33776", "pueblo": "Santalla", "municipio": "Santa Eulalia de Oscos", "provincia": "Asturias" },
+ "contacto": {
+  "reservas": { "texto": "634 888 389", "tel": "+34634888389", "wa": "34634888389" },
+  "llaves": { "texto": "656 259 561", "tel": "+34656259561" },
+  "correo": "apartamentosveredas@gmail.com",
+  "facebook": "https://www.facebook.com/apartamentosruralesveredas",
+  "instagram": "https://www.instagram.com/apartamentosruralesveredas/",
+  "instagram_txt": "@apartamentosruralesveredas",
+  "tiktok": "https://www.tiktok.com/@veredasrural",
+  "tiktok_txt": "@veredasrural"
+ },
+ "plazas": 8,
+ "descuento_directo": 10,
+ "apartamentos": [
+  {
+   "id": "alpendre", "nombre": "El Alpendre", "articulo": "El", "palabra": "alpendre",
+   "significa": "Alpendre: cobertizo, porche",
+   "personas": 5, "m2": 60, "dormitorios": 2, "camas": "Dos camas dobles, cada una en su dormitorio, y un sofá cama en el salón", "banos": 1,
+   "caracter": "El de la pared de pizarra: dos dormitorios, salón con la piedra vista y patio con barbacoa.",
+   "propio": [
+    { "icono": "patio", "titulo": "Patio y barbacoa", "texto": "Patio y terraza con muebles de fuera, y barbacoa." },
+    { "icono": "cama", "titulo": "Dos dormitorios", "texto": "Uno con armario tallado y otro con contraventanas de madera, cada uno con cama doble." },
+    { "icono": "pizarra", "titulo": "La pared de pizarra", "texto": "El salón guarda la piedra vista de la casa, con su balda de barro." }
+   ],
+   "foto": "alpendre-salon", "placa": "placa-alpendre",
+   "precio": 110, "max": 5
+  },
+  {
+   "id": "madriguera", "nombre": "La Madriguera", "articulo": "La", "palabra": "madriguera",
+   "significa": "Madriguera: la guarida del conejo (los dos de la placa)",
+   "personas": 3, "m2": 40, "dormitorios": 1, "camas": "Una cama doble en el dormitorio y un sofá cama en el salón", "banos": 1,
+   "caracter": "La del balcón a las montañas: un ventanal en esquina abierto al bosque.",
+   "propio": [
+    { "icono": "balcon", "titulo": "Balcón a las montañas", "texto": "Balcón privado con vistas a la Reserva de la Biosfera, al jardín y al monte." },
+    { "icono": "ventana", "titulo": "Ventanal en esquina", "texto": "Dos paredes de ventanas de madera sobre el valle, con la mesa al lado." },
+    { "icono": "lavadora", "titulo": "Lavadora", "texto": "Con plancha y tendedero: para estancias largas." }
+   ],
+   "foto": "madriguera-ventanal", "placa": "placa-madriguera",
+   "precio": 75, "max": 3
+  }
+ ],
+ "en_los_dos": [
+  { "id": "cocina", "icono": "cocina", "nombre": "Cocina equipada", "detalle": "Nevera, fogones, microondas, tostadora, tetera o cafetera y menaje." },
+  { "id": "calefaccion", "icono": "calefaccion", "nombre": "Calefacción", "detalle": "Radiadores en todas las estancias: abierto todo el año." },
+  { "id": "wifi", "icono": "wifi", "nombre": "Wifi", "detalle": "Gratis, en los dos apartamentos." },
+  { "id": "tele", "icono": "tele", "nombre": "Televisión", "detalle": "De pantalla plana." },
+  { "id": "ropa", "icono": "toalla", "nombre": "Ropa de cama y toallas", "detalle": "Incluidas, con productos de limpieza." },
+  { "id": "bano", "icono": "ducha", "nombre": "Baño privado", "detalle": "Con artículos de aseo." },
+  { "id": "terraza", "icono": "terraza", "nombre": "Terraza", "detalle": "Con muebles de exterior, en los dos." },
+  { "id": "barbacoa", "icono": "barbacoa", "nombre": "Barbacoa", "detalle": "Para las tardes de verano." },
+  { "id": "cuna", "icono": "cuna", "nombre": "Cuna a petición", "detalle": "Según disponibilidad. El parque cuna, avisando antes: desde 10 €." },
+  { "id": "lavadora", "icono": "lavadora", "nombre": "Lavadora", "detalle": "Solo en La Madriguera, con plancha y tendedero." }
+ ],
+ "condiciones": {
+  "entrada": "17:00", "entrada_hasta": "0:00", "aviso_min": 30,
+  "salida_desde": "8:00", "salida": "12:00",
+  "silencio": ["23:00", "9:00"],
+  "cuna": 10
+ }
+}

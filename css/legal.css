@@ -1,0 +1,28 @@
+/* Apartamentos Rurales Veredas · páginas legales y 404 (las variables, en css/base.css) */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .72em 1.35em; border-radius: var(--radio); border: 1.5px solid transparent; font: 600 1rem/1.1 var(--letra-texto); text-decoration: none; }
+.btn--claro { background: #F3EEF8; color: #151227; }
+.legal-cab { background: var(--cielo-dia); padding: 16px 0; border-bottom: 1px solid var(--linea); }
+.legal-cab .env { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.legal-marca img { height: 54px; width: auto; }
+.legal-cab .volver { color: var(--acento-texto); }
+.legal { padding: clamp(40px, 7vw, 80px) 0; }
+.legal .env { max-width: 760px; }
+.legal h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 1.4rem; }
+.legal h2 { font-size: 1.4rem; margin: 2rem 0 .7rem; }
+.legal dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 1rem 0; }
+.legal dt { font-weight: 650; }
+.legal dd { margin: 0; }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin-bottom: .5rem; }
+.aviso { padding: 10px 14px; border-left: 3px solid var(--marca); background: var(--superficie); }
+.legal-pie { padding: 24px 0 40px; border-top: 1px solid var(--linea); }
+.legal-pie .env { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+/* el 404: de noche; «Veredas» ya se ha hundido detrás del monte y solo asoma la punta de las letras */
+.no-hay { min-height: 100svh; display: grid; place-items: center; background: var(--noche); color: var(--texto); }
+.no { width: min(680px, calc(100vw - 32px)); padding: 48px 0; }
+.no__monte { position: relative; height: clamp(64px, 14vw, 120px); margin: 0 0 1.4rem; overflow: hidden; }
+.no__monte span { position: absolute; left: 0; top: 52%; font: 800 clamp(5rem, 20vw, 10rem)/1 var(--letra-titular); letter-spacing: -.02em; color: #F6E4EF; }
+.no__monte::after { content: ""; position: absolute; left: -10%; right: -10%; bottom: -60%; height: 120%; background: #09060D; border-radius: 50% 50% 0 0 / 30% 40% 0 0; }
+.no h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 1rem; }
+.no p { color: var(--texto-suave); }
+.no__aptos { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0; margin: 1.2rem 0 2rem; font-size: 1.2rem; font-weight: 650; }

@@ -1,0 +1,323 @@
+{
+ "lat": 43.259379,
+ "lon": -7.025242,
+ "cota": 522,
+ "catastro": "A04310200PH69A · A04300200PH69A · A04310100PH69A",
+ "fuente": "Dirección General del Catastro (INSPIRE wfsBU BuildingPart y Consulta_DNPRC, 2026-11-30) y ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en LUGAR.md, «La casa».",
+ "rumbo_fachada": 29,
+ "nombre": "Apartamentos Rurales Veredas",
+ "lugar": "A Rúa, Santalla (Santa Eulalia de Oscos)",
+ "catastroParcelas": [
+  {
+   "rc": "A04310200PH69A",
+   "direccion": "LG STA EULALIA DE OSCOS 102(A) 33776 SANTA EULALIA DE OSCOS (ASTURIAS)",
+   "uso": "Residencial",
+   "m2Construidos": 267,
+   "ano": 1940
+  },
+  {
+   "rc": "A04300200PH69A",
+   "direccion": "LG STA EULALIA DE OSCOS 2(A) 33776 SANTA EULALIA DE OSCOS (ASTURIAS)",
+   "uso": "Residencial",
+   "m2Construidos": 213,
+   "ano": 1890
+  },
+  {
+   "rc": "A04310100PH69A",
+   "direccion": "LG STA EULALIA DE OSCOS 101(A) 33776 SANTA EULALIA DE OSCOS (ASTURIAS)",
+   "uso": "Residencial",
+   "m2Construidos": 174,
+   "ano": 1950
+  }
+ ],
+ "catastroNota": "El tejado de la foto son tres parcelas seguidas del Catastro (de noroeste a sureste); el Catastro no dice cuál guarda los apartamentos. Las tres, de uso residencial. Pegada al noroeste, la Casona (A04300100PH69A, 1890).",
+ "fachada": {
+  "rumbo": 29,
+  "hacia": "nordeste",
+  "nota": "La fachada de las puertas, a lo largo del camino de hormigón (una planta). La de detrás mira al valle (209°, suroeste) y tiene dos plantas: el terreno cae."
+ },
+ "rumbo_valle": 209,
+ "rumbo_eje": 119,
+ "cotaCamino": 523.9,
+ "cuerpo": {
+  "largo": 38.6,
+  "fondo": 11.7,
+  "tejado": "pizarra a cuatro aguas"
+ },
+ "foto": {
+  "archivo": "2021_06_P1070367-scaled.jpg",
+  "desde": "el camino, en la punta sureste, mirando al noroeste",
+  "rumbo": 299
+ },
+ "gps": {
+  "turismoAsturias": {
+   "lat": 43.25979,
+   "lon": -7.022435,
+   "aMetros": 232,
+   "nota": "cae en la rotonda de la entrada del pueblo (escultura «Aos Ferreiros»)"
+  },
+  "mapaDeSuWeb": {
+   "lat": 43.259232,
+   "lon": -7.027422,
+   "aMetros": 177,
+   "nota": "es el centro del mapa incrustado, no el alfiler: cae en un prado al oeste"
+  },
+  "aRuaOsm": {
+   "lat": 43.259442,
+   "lon": -7.025976,
+   "aMetros": 60,
+   "osm": "node/13167811265"
+  }
+ },
+ "planta": [
+  {
+   "id": "A04300200PH69A_part1",
+   "pisos": 1,
+   "anillo": [
+    [
+     8.05,
+     3.95
+    ],
+    [
+     -2.17,
+     -1.59
+    ],
+    [
+     -1.84,
+     -2.15
+    ],
+    [
+     2.29,
+     0.07
+    ],
+    [
+     4.56,
+     -4.15
+    ],
+    [
+     10.64,
+     -0.82
+    ]
+   ]
+  },
+  {
+   "id": "A04300200PH69A_part2",
+   "pisos": 2,
+   "anillo": [
+    [
+     8.05,
+     3.95
+    ],
+    [
+     5.05,
+     9.5
+    ],
+    [
+     -7.03,
+     2.84
+    ],
+    [
+     -7.44,
+     2.62
+    ],
+    [
+     -5.0,
+     -1.82
+    ],
+    [
+     -2.73,
+     -0.6
+    ],
+    [
+     -2.17,
+     -1.59
+    ]
+   ]
+  },
+  {
+   "id": "A04310100PH69A_part1",
+   "pisos": 1,
+   "anillo": [
+    [
+     16.56,
+     8.5
+    ],
+    [
+     8.05,
+     3.95
+    ],
+    [
+     10.64,
+     -0.82
+    ],
+    [
+     19.15,
+     3.84
+    ]
+   ]
+  },
+  {
+   "id": "A04310100PH69A_part2",
+   "pisos": 2,
+   "anillo": [
+    [
+     16.56,
+     8.5
+    ],
+    [
+     13.56,
+     14.05
+    ],
+    [
+     5.05,
+     9.5
+    ],
+    [
+     8.05,
+     3.95
+    ]
+   ]
+  },
+  {
+   "id": "A04310200PH69A_part1",
+   "pisos": 1,
+   "anillo": [
+    [
+     -16.35,
+     -7.92
+    ],
+    [
+     -17.89,
+     -8.81
+    ],
+    [
+     -15.87,
+     -12.36
+    ],
+    [
+     -14.41,
+     -11.58
+    ],
+    [
+     -13.19,
+     -13.8
+    ],
+    [
+     -8.41,
+     -11.14
+    ],
+    [
+     -11.33,
+     -5.81
+    ],
+    [
+     -16.11,
+     -8.36
+    ]
+   ]
+  },
+  {
+   "id": "A04310200PH69A_part2",
+   "pisos": 1,
+   "anillo": [
+    [
+     -5.0,
+     -1.82
+    ],
+    [
+     -4.76,
+     -2.26
+    ],
+    [
+     -11.33,
+     -5.81
+    ],
+    [
+     -8.41,
+     -11.14
+    ],
+    [
+     4.56,
+     -4.15
+    ],
+    [
+     2.29,
+     0.07
+    ],
+    [
+     -1.84,
+     -2.15
+    ],
+    [
+     -2.17,
+     -1.59
+    ],
+    [
+     -2.73,
+     -0.6
+    ]
+   ]
+  },
+  {
+   "id": "A04310200PH69A_part3",
+   "pisos": 2,
+   "anillo": [
+    [
+     -16.35,
+     -7.92
+    ],
+    [
+     -16.11,
+     -8.36
+    ],
+    [
+     -11.33,
+     -5.81
+    ],
+    [
+     -11.57,
+     -5.37
+    ]
+   ]
+  },
+  {
+   "id": "A04310200PH69A_part4",
+   "pisos": 2,
+   "anillo": [
+    [
+     -5.0,
+     -1.82
+    ],
+    [
+     -7.44,
+     2.62
+    ],
+    [
+     -14.98,
+     -1.48
+    ],
+    [
+     -18.38,
+     -4.15
+    ],
+    [
+     -16.35,
+     -7.92
+    ],
+    [
+     -11.57,
+     -5.37
+    ],
+    [
+     -11.33,
+     -5.81
+    ],
+    [
+     -4.76,
+     -2.26
+    ]
+   ]
+  }
+ ],
+ "coordenadas": "planta en metros desde el centro de la casa (lat, lon): x al este, z al sur"
+}

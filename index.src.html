@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartamentos Rurales Veredas (A Rúa, Santalla, Santa Eulalia de Oscos). No la han encargado:
+     maqueta local, sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>Veredas · Apartamentos rurales en Santalla, Los Oscos</title>
+<meta name="description" content="Dos apartamentos rurales, El Alpendre y La Madriguera, en una casa de piedra y pizarra de Santalla (Santa Eulalia de Oscos, Asturias), bajo el monte de la Reserva de la Biosfera.">
+<meta property="og:title" content="Veredas · Apartamentos rurales en Santalla, Los Oscos">
+<meta property="og:description" content="Una casa larga de piedra con tejado de pizarra, bajo el monte: El Alpendre (hasta 5) y La Madriguera (hasta 3).">
+<!--precarga-portada-->
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA «Detrás del monte»: su foto de día en capas, en las coordenadas de la foto (2560×1920, cielo alargado
+       760 px). Detrás, el cielo (degradado en CSS: la foto lo traía quemado); en medio, «Veredas» trazado en SVG; delante,
+       el monte y la casa con el cielo recortado (el LCP). Con movimiento, las capas siguen al puntero o al dedo con
+       distinta profundidad y, al bajar, las letras se hunden detrás del monte. Sin JS o con movimiento reducido: la foto
+       compuesta quieta, el titular legible y nada oculto. -->
+  <section class="portada" id="inicio" aria-labelledby="t-portada" data-cielo="dia">
+    <div class="portada__escena" data-modulo="portada">
+      <div class="portada__lienzo">
+        <div class="portada__tit-caja"><!--parte:partes/portada-titular.html--></div>
+        <!--portada-monte-->
+      </div>
+    </div>
+    <div class="portada__texto">
+      <h1 class="vh" id="t-portada">Veredas, apartamentos rurales</h1>
+      <p class="portada__sub">Dos apartamentos rurales en Santalla, Los Oscos</p>
+      <p class="portada__reserva">Reserva de la Biosfera Río Eo, Oscos y Terras de Burón</p>
+      <p class="portada__acc"><a class="btn btn--marca" href="#reservar">Ver fechas</a><a class="btn btn--claro" href="tel:<!--tel-->"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-tel" width="20" height="20"/></svg>Llamar</a></p>
+    </div>
+  </section>
+
+  <!-- 2. LA CASA -->
+  <section class="casa" id="casa" aria-labelledby="t-casa" data-cielo="dia">
+<!--casa-->
+  </section>
+
+  <!-- 3. LOS DOS APARTAMENTOS, cada uno con su carácter -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos" data-cielo="mediodia">
+<!--apartamentos-->
+  </section>
+
+  <!-- 4. LO QUE TIENEN y las condiciones -->
+  <section class="equipamiento" id="equipamiento" aria-labelledby="t-equipo" data-cielo="tarde">
+    <div class="escamas" aria-hidden="true"></div>
+<!--equipamiento-->
+  </section>
+
+  <!-- 5. DEL MONTE AL MAR: el hueco del 3D (agente Lugar 3D). El respaldo es de la Web. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar" data-cielo="ocaso">
+<!--lugar-texto-->
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+<!--lugar-pie-->
+  </section>
+
+  <!-- 6. ¿MONTE O MAR?: distancias medidas y el tiempo de los próximos días -->
+  <section class="plan-sec" id="plan" aria-labelledby="t-plan" data-cielo="rosa">
+<!--plan-->
+  </section>
+
+  <!-- 7. RESERVAR: el simulador, marcado -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar" data-cielo="lila">
+<!--reservar-->
+  </section>
+
+  <!-- 8. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto" data-cielo="anochecer">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/plan.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

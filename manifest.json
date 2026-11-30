@@ -1,0 +1,21 @@
+{
+ "name": "Apartamentos Rurales Veredas · Santalla, Los Oscos",
+ "short_name": "Veredas",
+ "lang": "es",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#EDF3F3",
+ "theme_color": "#175427",
+ "icons": [
+  {
+   "src": "marca/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "marca/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

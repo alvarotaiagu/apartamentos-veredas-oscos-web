@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prueba del módulo lugar · Veredas</title>
+<!-- Página de prueba del agente Lugar 3D (no es parte de la web). Solo el módulo, con variables de relleno para #lugar
+     (las de verdad las pone Web en css/base.css). Servir la carpeta de la web en el 9022 y abrir
+     http://localhost:9022/scripts/lugar-prueba.html  (añadir ?fps, ?ligera, ?hora=09:20, ?fecha=2026-06-21, ?sin-webgl). -->
+<style>
+  :root { --gutter: clamp(16px, 3.2vw, 40px); --ancho: 1320px; --cabecera: 0px;
+          --letra-titular: Georgia, 'Times New Roman', serif; --letra-texto: system-ui, sans-serif; --letra-cifras: system-ui, sans-serif; }
+  #lugar { --fondo: #1b1622; --superficie: #251f2e; --texto: #f4eee8; --texto-suave: #c9bfcb; --linea: #3d3447; --marca: #6f8f3a; --ardilla: #8a5a32; --acento: #d98a52;
+           color-scheme: dark; background: var(--fondo); color: var(--texto); padding-top: 72px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: #f4f1ea; color: #222; font-family: var(--letra-texto); line-height: 1.6; }
+  .relleno { height: 110vh; display: grid; place-items: center; color: #666; }
+  #lugar > h2, #lugar > p { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); font-family: var(--letra-titular); }
+  #lugar > p { margin-bottom: 28px; font-family: var(--letra-texto); color: var(--texto-suave); }
+</style>
+<link rel="stylesheet" href="../css/lugar.css">
+<script>
+  /* lo mismo que hace js/ahora.js de Web (contrato del ENCARGO): ?fecha=AAAA-MM-DD y ?hora=HH:MM, hora de Madrid */
+  (function () {
+    var V = (window.Veredas = window.Veredas || {}), q = new URLSearchParams(location.search);
+    V.ahora = function () {
+      var f = q.get('fecha'), h = q.get('hora');
+      if (!f && !h) return new Date();
+      var hoy = new Date(), d = f || hoy.toISOString().slice(0, 10), t = h || '12:00';
+      var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(d), n = /^(\d\d):(\d\d)$/.exec(t);
+      if (!m || !n) return new Date();
+      var mes = +m[2], ver = mes > 3 && mes < 11;                       // horario de verano aproximado (basta para probar)
+      return new Date(Date.UTC(+m[1], mes - 1, +m[3], +n[1] - (ver ? 2 : 1), +n[2]));
+    };
+  })();
+</script>
+<script src="../js/lugar.js" defer></script>
+</head>
+<body>
+  <div class="relleno">(arriba: los apartamentos)</div>
+  <section id="lugar">
+    <h2>Del monte al mar</h2>
+    <p>Texto de entrada de la sección (lo escribe Web).</p>
+    <div data-modulo="lugar"><div class="respaldo"><p>Respaldo de Web (sin JS): de la casa a la Playa de las Catedrales.</p></div></div>
+  </section>
+  <div class="relleno" id="despues">(abajo: ¿monte o mar?)</div>
+  <script>
+    addEventListener('DOMContentLoaded', function () {
+      var el = document.querySelector('[data-modulo="lugar"]');
+      var movimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.__lugar = window.Veredas.lugar.montar(el, { movimiento: movimiento, densidad: 'cargada' });
+    });
+  </script>
+</body>
+</html>

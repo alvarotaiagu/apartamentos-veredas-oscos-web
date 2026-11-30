@@ -1,0 +1,67 @@
+<!-- ============ pie DE NOCHE: el objeto se completa (PLIEGO §5 bis). En la portada, la casa de día con «Veredas» asomando
+     por detrás del monte; aquí, la misma casa al anochecer (su foto, a su tamaño o menor), la farola encendida y el nombre
+     detrás del monte ya negro. El borde de arriba, el alero de pizarra en escama. ============ -->
+<footer class="pie" id="pie">
+  <div class="escamas escamas--alero" aria-hidden="true"></div>
+  <div class="env">
+    <!--pie-noche-->
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p><!--pie-donde--></p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><!--pie-reservas--></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Llaves</h2>
+        <p><!--pie-llaves--></p>
+        <h2 class="pie__h">Redes</h2>
+        <p><a href="https://www.facebook.com/apartamentosruralesveredas" target="_blank" rel="noopener">Facebook<span class="vh"> (se abre en otra pestaña)</span></a><br><a href="https://www.instagram.com/apartamentosruralesveredas/" target="_blank" rel="noopener">Instagram<span class="vh"> (se abre en otra pestaña)</span></a><br><a href="https://www.tiktok.com/@veredasrural" target="_blank" rel="noopener">TikTok<span class="vh"> (se abre en otra pestaña)</span></a></p>
+      </div>
+      <div class="pie__registro">
+        <img class="pie__logo" src="marca/logo-blanco.png" width="395" height="160" alt="Logotipo de Apartamentos Rurales Veredas" loading="lazy">
+        <p><!--pie-registro--></p>
+      </div>
+    </div>
+<!--creditos-->
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p><!--pie-titular--></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--marca" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el visor de fotos: se abre por el NOMBRE de la foto, no por su puesto (checklist 11). Nunca amplía una foto. -->
+<dialog class="visor" id="visor" aria-labelledby="visor-tit">
+  <div class="visor__in">
+    <p class="visor__tit" id="visor-tit"></p>
+    <figure class="visor__fig"><img id="visor-img" alt="" decoding="async"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__ant" type="button" id="visor-ant" aria-label="Foto anterior"><svg class="ico" width="24" height="24" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <button class="visor__btn visor__sig" type="button" id="visor-sig" aria-label="Foto siguiente"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <p class="visor__cuenta cifra" id="visor-cuenta" aria-live="polite"></p>
+    <button class="visor__cerrar" type="button" id="visor-cerrar"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-cerrar" width="22" height="22"/></svg><span>Cerrar</span></button>
+  </div>
+</dialog>
+
+<!-- el foco del teclado con la forma de una escama de pizarra del tejado (PLIEGO §5 bis): arriba recto, abajo redondo.
+     Lo coloca js/main.js sobre el elemento enfocado; el contorno del CSS queda debajo por si este no llega. -->
+<div class="foco-escama" id="foco-escama" aria-hidden="true"></div>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="anochecer" aria-pressed="true">Anochecer</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Pizarra</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->

@@ -1,0 +1,186 @@
+/* ------------------------------------------------------------------
+   Apartamentos Rurales Veredas · lugar.css · «Del monte al mar» (agente Lugar 3D)
+   Todo va bajo .lugar-mod (la clase que js/lugar.js pone en [data-modulo="lugar"]).
+   Lee las variables comunes de #lugar (las define Web; si #lugar es oscura, las
+   redefine dentro); los valores de detrás son de respaldo. No define colores de
+   página. El escenario del 3D lleva sus propios colores (texto claro sobre la
+   imagen, con velos): no depende de la paleta de la página para leerse.
+   ------------------------------------------------------------------ */
+.lugar-mod {
+  --l-fondo: var(--fondo, #17141c);
+  --l-sup: var(--superficie, #221d28);
+  --l-texto: var(--texto, #f3eee6);
+  --l-suave: var(--texto-suave, #c2b8c4);
+  --l-marca: var(--lugar-trazo, var(--acento, #c8743a));
+  --l-verde: var(--marca, #6f8f3a);
+  --l-linea: var(--linea, rgba(243, 238, 230, .22));
+  --l-tit: var(--letra-titular, Georgia, 'Times New Roman', serif);
+  --l-txt: var(--letra-texto, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif);
+  --l-cif: var(--letra-cifras, var(--letra-texto, system-ui, -apple-system, 'Segoe UI', sans-serif));
+  --l-foco: var(--foco, currentColor);
+  --lugar-arriba: var(--cabecera, 0px);
+  --lugar-pista: 860vh;
+  position: relative;
+  color: var(--l-texto);
+  font-family: var(--l-txt);
+}
+.lugar-mod *, .lugar-mod *::before, .lugar-mod *::after { box-sizing: border-box; }
+.lugar-mod p, .lugar-mod ol, .lugar-mod figure { margin: 0; }
+.lugar-mod ol { padding: 0; list-style: none; }
+.lugar-mod[data-modo="3d"] .lugar__planob { display: none; }
+.lugar-mod[data-modo="plano"] .lugar__pista { display: none; }
+.lugar__sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* ============ botones ============ */
+.lugar__btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55em 1.3em;
+  border: 1px solid transparent; border-radius: 999px; background: #f3eee6; color: #1d1a22;
+  font: 600 .95rem/1.1 var(--l-txt); cursor: pointer;
+  transition: transform .18s ease, background-color .18s ease, border-color .18s ease;
+}
+.lugar__btn:hover { transform: translateY(-1px); background: #fff; }
+.lugar__btn:active { transform: translateY(0) scale(.98); }
+.lugar__btn--suave { min-height: 40px; padding: .45em 1em; background: rgba(16, 14, 20, .64); color: #fbf7f0; border-color: rgba(255, 255, 255, .36); font-weight: 500; font-size: .85rem; }
+.lugar__btn--suave:hover { background: rgba(16, 14, 20, .84); border-color: rgba(255, 255, 255, .72); }
+.lugar-mod :focus-visible { outline: 2px solid var(--l-foco); outline-offset: 3px; }
+.lugar__escenario :focus-visible { outline-color: #fff; }
+
+/* ============ el vuelo: pista alta y escenario pegado ============ */
+.lugar__pista { position: relative; height: var(--lugar-pista); }
+.lugar__escenario {
+  position: sticky; top: var(--lugar-arriba); height: calc(100vh - var(--lugar-arriba)); height: calc(100svh - var(--lugar-arriba));
+  min-height: 440px; overflow: hidden; background: #111016; color: #fbf7f0; isolation: isolate;
+}
+.lugar__escenario::before, .lugar__escenario::after { content: ''; position: absolute; left: 0; right: 0; z-index: 2; pointer-events: none; }
+.lugar__escenario::before { top: 0; height: 40%; background: linear-gradient(180deg, rgba(10, 9, 14, .62), rgba(10, 9, 14, .2) 55%, rgba(10, 9, 14, 0)); }
+.lugar__escenario::after { bottom: 0; height: 30%; background: linear-gradient(0deg, rgba(10, 9, 14, .72), rgba(10, 9, 14, .26) 60%, rgba(10, 9, 14, 0)); }
+.lugar__lienzo { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: 0; }
+.lugar__lienzo[hidden] { display: none; }
+
+/* mientras carga */
+.lugar__espera {
+  position: absolute; inset: 0; z-index: 6; display: grid; align-content: center; justify-items: center; gap: .8rem; padding: 12vh 6vw;
+  background: radial-gradient(120% 80% at 50% 110%, #3b2a46 0%, #17141c 60%); transition: opacity .8s ease, visibility 0s linear .8s;
+}
+.lugar__espera-t { font: 500 clamp(2rem, 6vw, 4.2rem)/1 var(--l-tit); letter-spacing: -.02em; text-align: center; }
+.lugar__aviso { font-size: .95rem; color: #ddd3de; min-height: 1.4em; text-align: center; }
+.lugar--listo .lugar__espera { opacity: 0; visibility: hidden; pointer-events: none; }
+
+/* dónde se está: el tramo, el sitio y lo que viene */
+.lugar__hud { position: absolute; z-index: 4; left: clamp(16px, 3.4vw, 48px); top: clamp(18px, 5vh, 52px); max-width: min(36rem, 62%); text-shadow: 0 1px 14px rgba(0, 0, 0, .55); pointer-events: none; }
+.lugar__fase { display: flex; align-items: center; gap: .7em; font: 600 .78rem/1 var(--l-txt); letter-spacing: .2em; text-transform: uppercase; }
+.lugar__fase::before { content: ''; width: 2.2em; height: 2px; border-radius: 2px; background: currentColor; opacity: .8; }
+.lugar-mod .lugar__donde { margin-top: .7rem; display: grid; gap: .45rem; }
+.lugar__donde b { font: 500 clamp(1.9rem, 5vw, 3.9rem)/1 var(--l-tit); letter-spacing: -.02em; text-wrap: balance; }
+.lugar__donde span { font-size: clamp(.88rem, 1.25vw, 1.02rem); line-height: 1.4; opacity: .94; max-width: 44ch; font-variant-numeric: tabular-nums; }
+
+/* el mapa pequeño: dónde va la cámara */
+.lugar__mini { position: absolute; z-index: 4; right: clamp(16px, 3.4vw, 48px); top: clamp(18px, 5vh, 52px); width: clamp(92px, 9vw, 132px); aspect-ratio: 1000 / 2124; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 24px rgba(0, 0, 0, .45), 0 0 0 1px rgba(255, 255, 255, .28); pointer-events: none; }
+.lugar__mini svg { display: block; width: 100%; height: 100%; }
+.lugar__mini .lugar__limite { stroke-width: 7; }
+.lugar__mini .lugar__ruta { stroke-width: 9; }
+.lugar__mini .lugar__ruta-fondo { stroke-width: 15; }
+.lugar__mini .lugar__ruta-tramo { stroke-width: 13; }
+.lugar__mini .lugar__norte { display: none; }
+
+.lugar__escenario > .lugar__cielo { position: absolute; z-index: 4; left: clamp(16px, 3.4vw, 48px); bottom: 34px; max-width: 46ch; font-size: .82rem; line-height: 1.4; opacity: .94; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); }
+.lugar__botones { position: absolute; z-index: 5; right: clamp(16px, 3.4vw, 48px); bottom: 30px; display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+.lugar__creditos { position: absolute; z-index: 4; left: clamp(16px, 3.4vw, 48px); right: clamp(16px, 3.4vw, 48px); bottom: 8px; font-size: .68rem; line-height: 1.3; opacity: .8; }
+.lugar__fps { position: absolute; z-index: 7; left: 8px; top: 8px; padding: .3em .6em; background: rgba(0, 0, 0, .7); color: #9f9; font: 12px/1.3 ui-monospace, Consolas, monospace; border-radius: 4px; max-width: 70%; }
+
+/* rótulos sobre el relieve */
+.lugar__rotulos { position: absolute; inset: 0; z-index: 3; pointer-events: none; overflow: hidden; }
+.lugar__rotulo { position: absolute; left: 0; top: 0; opacity: 0; transition: opacity .4s ease; will-change: transform; }
+.lugar__rotulo.es-visible { opacity: 1; }
+.lugar__rotulo > span { position: absolute; left: 0; bottom: 20px; transform: translateX(-50%); display: grid; justify-items: center; gap: .12em; padding: .32em .7em .36em; border-radius: 6px; background: rgba(16, 14, 20, .78); color: #fbf7f0; white-space: nowrap; }
+.lugar__rotulo > span::after { content: ''; position: absolute; left: 50%; top: 100%; width: 1px; height: 20px; background: rgba(255, 255, 255, .8); }
+.lugar__rotulo b { font: 500 .92rem/1.1 var(--l-tit); }
+.lugar__rotulo small { font: 400 .7rem/1.1 var(--l-txt); opacity: .86; font-variant-numeric: tabular-nums; }
+.lugar__rotulo--casa > span, .lugar__rotulo--destino > span { background: #f3eee6; color: #1d1a22; }
+.lugar__rotulo--casa b, .lugar__rotulo--destino b { font-size: 1.05rem; font-weight: 600; }
+.lugar__rotulo--casa > span::after, .lugar__rotulo--destino > span::after { background: #f3eee6; }
+.lugar__rotulo[class*="lugar__rotulo--lugar-"] > span, .lugar__rotulo--limite > span { background: none; padding: 0; text-shadow: 0 1px 10px rgba(0, 0, 0, .8), 0 0 2px rgba(0, 0, 0, .6); }
+.lugar__rotulo[class*="lugar__rotulo--lugar-"] > span::after, .lugar__rotulo--limite > span::after { height: 10px; opacity: .6; }
+.lugar__rotulo--lugar-agua b, .lugar__rotulo--lugar-mar b { font-style: italic; letter-spacing: .04em; }
+.lugar__rotulo--lugar-mar > span::after { display: none; }
+.lugar__rotulo--limite b { color: #eef6cf; font: 600 .74rem/1.1 var(--l-txt); letter-spacing: .16em; text-transform: uppercase; }
+
+/* ============ plan B: el mapa del camino ============ */
+/* El módulo va a sangre (así lo monta Web); el plan B y las fuentes se alinean con el titular de la sección. */
+.lugar__planob, .lugar__fuente { width: 100%; max-width: var(--ancho, 1360px); margin-inline: auto; padding-inline: var(--gutter, clamp(16px, 3.2vw, 40px)); }
+.lugar-mod { padding-bottom: clamp(2rem, 5vw, 4rem); }
+.lugar__planob { display: grid; gap: clamp(1.4rem, 3vw, 2.4rem); margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+.lugar__cifras { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem clamp(1rem, 3vw, 2.5rem); }
+.lugar__cifras p { display: grid; gap: .35rem; align-content: start; padding-top: .8rem; border-top: 1px solid var(--l-linea); }
+.lugar__cifras b { font: 600 clamp(1.9rem, 4.4vw, 3.2rem)/1 var(--l-cif); letter-spacing: -.03em; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.lugar__cifras span { font-size: .9rem; line-height: 1.35; color: var(--l-suave); }
+
+.lugar__plano { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.lugar__mapa { display: grid; gap: .6rem; justify-items: start; }
+.lugar__mapa-marco { position: relative; height: min(84vh, 900px); aspect-ratio: 1000 / 2124; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--l-linea); background: #1c2421; }
+.lugar__mapa-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.lugar__mapa figcaption { font-size: .82rem; line-height: 1.45; color: var(--l-suave); max-width: 46ch; }
+.lugar__fuera { fill: rgba(10, 9, 14, .5); }
+.lugar__limite { fill: none; stroke: #eef6cf; stroke-width: 2.6; stroke-linejoin: round; stroke-dasharray: 10 6; vector-effect: non-scaling-stroke; }
+.lugar__mini .lugar__limite { stroke-dasharray: none; vector-effect: none; }
+.lugar__ruta-fondo { fill: none; stroke: rgba(16, 14, 20, .55); stroke-width: 9; stroke-linejoin: round; stroke-linecap: round; }
+.lugar__ruta { fill: none; stroke: #f6eadb; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.lugar__ruta-tramo { fill: none; stroke: var(--l-marca); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+.lugar__mini .lugar__ruta-tramo { stroke: #f0a56b; }
+.lugar__punto { fill: #f6eadb; stroke: rgba(16, 14, 20, .8); stroke-width: 2; }
+.lugar__punto.es-casa, .lugar__punto.es-destino { fill: var(--l-marca); stroke: #fff; stroke-width: 3; }
+.lugar__mini .lugar__punto.es-casa, .lugar__mini .lugar__punto.es-destino { fill: #f0a56b; stroke-width: 5; }
+.lugar__yo { fill: #fff; stroke: var(--l-marca); stroke-width: 5; }
+.lugar__mini .lugar__yo { stroke: #f0a56b; stroke-width: 9; }
+.lugar__lugar { fill: #fff; paint-order: stroke; stroke: rgba(10, 9, 14, .78); stroke-width: 5px; stroke-linejoin: round; font: 600 26px var(--l-txt); }
+.lugar__lugar--pueblo { font-weight: 500; font-size: 22px; }
+.lugar__lugar--agua, .lugar__lugar--mar { font-style: italic; font-weight: 500; letter-spacing: .04em; fill: #d9ecf5; }
+.lugar__lugar--limite { fill: #eef6cf; font-size: 19px; letter-spacing: .14em; text-transform: uppercase; }
+.lugar__norte path { fill: none; stroke: #fff; stroke-width: 3; }
+.lugar__norte text { fill: #fff; font: 700 22px var(--l-txt); paint-order: stroke; stroke: rgba(10, 9, 14, .7); stroke-width: 4px; }
+.lugar__mapa-botones { position: absolute; inset: 0; }
+.lugar__marca { position: absolute; width: 32px; height: 32px; margin: -16px 0 0 -16px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.lugar__marca::before { content: ''; position: absolute; inset: 9px; border-radius: 50%; border: 2px solid transparent; transition: border-color .18s ease, transform .18s ease; }
+.lugar__marca:hover::before, .lugar__marca:focus-visible::before { border-color: #fff; transform: scale(1.35); }
+.lugar__marca.es-tramo::before { border-color: var(--l-marca); }
+
+.lugar__lado { display: grid; gap: 1.1rem; align-content: start; }
+.lugar__tramos-t { font: 600 .78rem/1 var(--l-txt); letter-spacing: .18em; text-transform: uppercase; color: var(--l-suave); }
+.lugar__tramos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.lugar__tramo { display: flex; align-items: center; gap: .65rem; min-height: 48px; padding: .55rem .9rem; border: 1px solid var(--l-linea); border-radius: 10px; background: none; color: inherit; font: 500 1rem/1.2 var(--l-txt); text-align: left; cursor: pointer; transition: border-color .18s ease, background-color .18s ease; }
+.lugar__tramo:hover { border-color: var(--l-texto); }
+.lugar__tramo[aria-pressed="true"] { border-color: var(--l-marca); background: color-mix(in srgb, var(--l-marca) 16%, transparent); }
+.lugar__tramo-n { display: inline-grid; place-items: center; width: 1.7em; height: 1.7em; border-radius: 50%; border: 1px solid currentColor; font: 600 .8rem/1 var(--l-cif); flex: none; }
+.lugar__lectura { min-height: 6.5em; display: grid; gap: .4rem; align-content: start; font-size: 1rem; line-height: 1.5; }
+.lugar__lectura-t { font: 400 1rem/1.35 var(--l-txt); color: var(--l-suave); font-variant-numeric: tabular-nums; }
+.lugar__lectura-t b { font: 500 clamp(1.25rem, 2.2vw, 1.6rem)/1.15 var(--l-tit); color: var(--l-texto); }
+.lugar__sitios { display: grid; border-top: 1px solid var(--l-linea); }
+.lugar__sitios li { display: grid; grid-template-columns: 4.8em minmax(0, 1fr); gap: .1rem .8rem; align-items: baseline; padding: .55rem .1rem; border-bottom: 1px solid var(--l-linea); }
+.lugar__sitio-km { font: 400 .82rem var(--l-cif); font-variant-numeric: tabular-nums; color: var(--l-suave); }
+.lugar__sitios b { font: 500 1rem/1.25 var(--l-txt); }
+.lugar__sitios small { grid-column: 2; font-size: .8rem; line-height: 1.35; color: var(--l-suave); }
+.lugar__sitios .es-casa b, .lugar__sitios .es-destino b { font-weight: 700; }
+.lugar__planob > .lugar__cielo { font-size: .92rem; line-height: 1.5; color: var(--l-suave); max-width: 70ch; }
+.lugar__acciones:has(> [hidden]:only-child) { display: none; }
+.lugar-mod .lugar__fuente { margin-top: clamp(1.2rem, 3vw, 2rem); font-size: .76rem; line-height: 1.5; color: var(--l-suave); }
+
+/* ============ estrecho ============ */
+@media (max-width: 820px) {
+  .lugar-mod { --lugar-pista: 720vh; }
+  .lugar__cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lugar__plano { grid-template-columns: minmax(0, 1fr); }
+  .lugar__mapa { justify-items: center; }
+  .lugar__mapa-marco { height: auto; width: min(100%, 360px); }
+  .lugar__hud { max-width: calc(100% - 130px); }
+  .lugar__donde b { font-size: clamp(1.6rem, 7.5vw, 2.4rem); }
+  .lugar__mini { width: 84px; }
+  .lugar__escenario > .lugar__cielo { bottom: 92px; right: 16px; max-width: none; font-size: .76rem; }
+  .lugar__botones { bottom: 34px; left: 16px; right: 16px; justify-content: flex-start; }
+  .lugar__btn--suave { min-height: 40px; font-size: .8rem; }
+  .lugar__creditos { font-size: .6rem; bottom: 6px; }
+  .lugar__rotulo b { font-size: .82rem; }
+}
+@media (max-width: 420px) { .lugar__tramos { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) {
+  .lugar-mod *, .lugar-mod *::before, .lugar-mod *::after { transition: none !important; }
+}

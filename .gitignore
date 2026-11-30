@@ -1,0 +1,9 @@
+ref/origen/
+ref/raw/portada/
+ref/raw/lugar-cache/
+ref/raw/fuentes/
+node_modules/
+*.log
+ref/
+ENCARGO.md
+PENDIENTES.md

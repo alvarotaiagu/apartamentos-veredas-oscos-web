@@ -1,0 +1,411 @@
+{
+ "fuente": "OSRM sobre © colaboradores de OpenStreetMap (ODbL): coche en router.project-osrm.org; a pie en routing.openstreetmap.de",
+ "fecha": "2026-11-30",
+ "nota": "Tiempos de OSRM sin tráfico ni paradas: orientativos. snap_destino_m = distancia del sitio al camino donde acaba la ruta.",
+ "casa": {
+  "lat": 43.259379,
+  "lon": -7.025242,
+  "fuente": "data/lugar-casa.json (Lugar 3D: Catastro A04310200PH69A · A04300200PH69A · A04310100PH69A)"
+ },
+ "sitios": [
+  {
+   "id": "piscina",
+   "lado": "monte",
+   "nombre": "Piscina municipal",
+   "que": "La de Santa Eulalia, en el pueblo",
+   "icono": "piscina",
+   "osm": "way/98634712",
+   "osm_nombre": "Piscina Municipal de Santa Eulalia de Oscos",
+   "lat": 43.25975,
+   "lon": -7.02468,
+   "recta_km": 0.1,
+   "coche": {
+    "km": 0.6,
+    "minutos": 1,
+    "snap_destino_m": 24,
+    "carreteras": []
+   },
+   "pie": {
+    "km": 0.4,
+    "minutos": 5,
+    "snap_destino_m": 24
+   }
+  },
+  {
+   "id": "sargadelos",
+   "lado": "monte",
+   "nombre": "Casa natal del Marqués de Sargadelos",
+   "que": "Museo en Ferreirela de Baxo, la casa donde nació Antonio Raimundo Ibáñez",
+   "icono": "museo",
+   "osm": "way/509506861",
+   "osm_nombre": "Casa Natal del Marqués de Sargadelos",
+   "lat": 43.24739,
+   "lon": -7.01145,
+   "recta_km": 1.7,
+   "coche": {
+    "km": 2.1,
+    "minutos": 3,
+    "snap_destino_m": 7,
+    "carreteras": []
+   },
+   "pie": {
+    "km": 2,
+    "minutos": 27,
+    "snap_destino_m": 7
+   }
+  },
+  {
+   "id": "mazonovo",
+   "lado": "monte",
+   "nombre": "Mazonovo",
+   "que": "El mazo de agua que aún golpea el hierro: conjunto etnográfico",
+   "icono": "mazo",
+   "osm": "node/9168136537",
+   "osm_nombre": "Conjunto Etnográfico de Mazonovo",
+   "lat": 43.23512,
+   "lon": -7.01363,
+   "recta_km": 2.9,
+   "coche": {
+    "km": 3.4,
+    "minutos": 4,
+    "snap_destino_m": 80,
+    "carreteras": [
+     "AS-27"
+    ]
+   },
+   "pie": {
+    "km": 3.5,
+    "minutos": 46,
+    "snap_destino_m": 7
+   }
+  },
+  {
+   "id": "seimeira",
+   "lado": "monte",
+   "nombre": "La Seimeira (PR-AS 116)",
+   "que": "La ruta sale de Pumares y sube por el río Agüeira hasta la cascada",
+   "icono": "cascada",
+   "osm": "node/1137818573",
+   "destino": "Pumares",
+   "osm_nombre": "Pumares",
+   "lat": 43.26192,
+   "lon": -7.03284,
+   "recta_km": 0.7,
+   "coche": {
+    "km": 0.7,
+    "minutos": 1,
+    "snap_destino_m": 3,
+    "carreteras": []
+   },
+   "pie": {
+    "km": 0.7,
+    "minutos": 10,
+    "snap_destino_m": 3
+   }
+  },
+  {
+   "id": "coba",
+   "lado": "monte",
+   "nombre": "Ruta de La Coba (PR-AS 153)",
+   "que": "El pasado minero del concejo y la roca de A Coba; sale de su panel, junto a Ferreira",
+   "icono": "ruta",
+   "osm": "node/11007751505",
+   "osm_nombre": "RUTA DA COBA",
+   "lat": 43.23545,
+   "lon": -6.99449,
+   "recta_km": 3.6,
+   "coche": {
+    "km": 4.8,
+    "minutos": 9,
+    "snap_destino_m": 11,
+    "carreteras": [
+     "AS-27"
+    ]
+   },
+   "pie": {
+    "km": 4.4,
+    "minutos": 58,
+    "snap_destino_m": 5
+   }
+  },
+  {
+   "id": "ferreira",
+   "lado": "monte",
+   "nombre": "Área recreativa de Ferreira",
+   "que": "Zona de baño y canoas en el río",
+   "icono": "rio",
+   "osm": "relation/6699114",
+   "osm_nombre": "Área Recreativa de Ferreira",
+   "lat": 43.2359,
+   "lon": -6.99431,
+   "recta_km": 3.6,
+   "coche": {
+    "km": 4.9,
+    "minutos": 9,
+    "snap_destino_m": 13,
+    "carreteras": [
+     "AS-27"
+    ]
+   },
+   "pie": {
+    "km": 4.4,
+    "minutos": 59,
+    "snap_destino_m": 13
+   }
+  },
+  {
+   "id": "villanueva",
+   "lado": "monte",
+   "nombre": "Monasterio de Villanueva de Oscos",
+   "que": "Santa María de Villanueva, monasterio del siglo XII",
+   "icono": "iglesia",
+   "osm": "relation/13642290",
+   "osm_nombre": "Monasterio de Santa María",
+   "lat": 43.31174,
+   "lon": -6.98584,
+   "recta_km": 6.6,
+   "coche": {
+    "km": 11.1,
+    "minutos": 17,
+    "snap_destino_m": 24,
+    "carreteras": [
+     "AS-33"
+    ]
+   }
+  },
+  {
+   "id": "mon",
+   "lado": "monte",
+   "nombre": "Palacio de Mon (San Martín de Oscos)",
+   "que": "Casa señorial de San Martín de Oscos",
+   "icono": "palacio",
+   "osm": "way/1436720740",
+   "osm_nombre": "Palacio de Mon",
+   "lat": 43.26983,
+   "lon": -6.91493,
+   "recta_km": 9,
+   "coche": {
+    "km": 15.3,
+    "minutos": 25,
+    "snap_destino_m": 16,
+    "carreteras": [
+     "AS-33",
+     "AS-362"
+    ]
+   }
+  },
+  {
+   "id": "salime",
+   "lado": "monte",
+   "nombre": "Presa de Salime",
+   "que": "El embalse del Navia y su presa, camino de Grandas",
+   "icono": "presa",
+   "osm": "way/89754799",
+   "osm_nombre": "Presa de Salime",
+   "lat": 43.23649,
+   "lon": -6.84694,
+   "recta_km": 14.7,
+   "coche": {
+    "km": 36.5,
+    "minutos": 41,
+    "snap_destino_m": 46,
+    "carreteras": [
+     "AS-33",
+     "AS-362",
+     "AS-11",
+     "AS-12",
+     "AS-14"
+    ]
+   }
+  },
+  {
+   "id": "grandas",
+   "lado": "monte",
+   "nombre": "Grandas de Salime",
+   "que": "La villa y su Museo Etnográfico",
+   "icono": "pueblo",
+   "osm": "node/209249537",
+   "osm_nombre": "Grandas de Salime",
+   "lat": 43.21766,
+   "lon": -6.87572,
+   "recta_km": 13,
+   "coche": {
+    "km": 30.3,
+    "minutos": 35,
+    "snap_destino_m": 4,
+    "carreteras": [
+     "AS-33",
+     "AS-362",
+     "AS-11",
+     "AS-12"
+    ]
+   }
+  },
+  {
+   "id": "fonsagrada",
+   "lado": "monte",
+   "nombre": "A Fonsagrada",
+   "que": "Ya en Lugo, la villa más alta del Camino Primitivo",
+   "icono": "pueblo",
+   "osm": "node/828410655",
+   "osm_nombre": "A Fonsagrada",
+   "lat": 43.12483,
+   "lon": -7.06766,
+   "recta_km": 15.4,
+   "coche": {
+    "km": 20.9,
+    "minutos": 26,
+    "snap_destino_m": 14,
+    "carreteras": [
+     "AS-27",
+     "LU-703",
+     "LU-701"
+    ]
+   }
+  },
+  {
+   "id": "tapia",
+   "lado": "mar",
+   "nombre": "Anguileiro, en Tapia de Casariego",
+   "que": "La playa del pueblo (medido hasta Tapia: OSM no le pone nombre)",
+   "icono": "ola",
+   "osm": "node/534368588",
+   "osm_nombre": "Tapia de Casariego",
+   "lat": 43.56961,
+   "lon": -6.94392,
+   "recta_km": 35.1,
+   "coche": {
+    "km": 49.1,
+    "minutos": 50,
+    "snap_destino_m": 38,
+    "carreteras": [
+     "AS-27",
+     "AS-11",
+     "N-640",
+     "N-634"
+    ]
+   }
+  },
+  {
+   "id": "mexota",
+   "lado": "mar",
+   "nombre": "Playa de La Mexota",
+   "que": "Entre Tapia y Castropol",
+   "icono": "ola",
+   "osm": "way/1219684703",
+   "osm_nombre": "Playa de Mexota",
+   "lat": 43.55664,
+   "lon": -6.97726,
+   "recta_km": 33.3,
+   "coche": {
+    "km": 46.1,
+    "minutos": 50,
+    "snap_destino_m": 280,
+    "carreteras": [
+     "AS-27",
+     "AS-11",
+     "N-640"
+    ]
+   }
+  },
+  {
+   "id": "penarronda",
+   "lado": "mar",
+   "nombre": "Playa de Penarronda",
+   "que": "Castropol: arenal largo con dunas",
+   "icono": "ola",
+   "osm": "way/42731080",
+   "osm_nombre": "Playa de Peñarronda",
+   "lat": 43.55328,
+   "lon": -6.99682,
+   "recta_km": 32.8,
+   "coche": {
+    "km": 44.7,
+    "minutos": 47,
+    "snap_destino_m": 146,
+    "carreteras": [
+     "AS-27",
+     "AS-11",
+     "N-640"
+    ]
+   }
+  },
+  {
+   "id": "catedrales",
+   "lado": "mar",
+   "nombre": "Playa de las Catedrales",
+   "que": "Ribadeo: los arcos se ven con la marea baja; en verano y Semana Santa, con reserva oficial",
+   "icono": "arco",
+   "osm": "relation/5484102",
+   "reserva": "https://ascatedrais.xunta.gal/monatr/inicio?lang=es",
+   "osm_nombre": "Playa de las Catedrales",
+   "lat": 43.55433,
+   "lon": -7.15629,
+   "recta_km": 34.5,
+   "coche": {
+    "km": 51,
+    "minutos": 53,
+    "snap_destino_m": 161,
+    "carreteras": [
+     "AS-27",
+     "AS-11",
+     "N-642",
+     "N-634"
+    ]
+   }
+  }
+ ],
+ "sin_osm": [
+  {
+   "id": "rutaconarte",
+   "lado": "monte",
+   "nombre": "Ruta con Arte",
+   "que": "Esculturas en el bosque, como las bellotas gigantes. El punto de salida, por confirmar (no está en OpenStreetMap).",
+   "icono": "ruta"
+  }
+ ],
+ "llegar": {
+  "oviedo": {
+   "nombre": "Oviedo",
+   "lat": 43.36186,
+   "lon": -5.84836,
+   "km": 173.5,
+   "minutos": 130,
+   "snap_destino_m": 9,
+   "carreteras": [
+    "A-66",
+    "A-8",
+    "N-640",
+    "AS-11",
+    "AS-27"
+   ]
+  },
+  "lugo": {
+   "nombre": "Lugo",
+   "lat": 43.01184,
+   "lon": -7.55657,
+   "km": 79.2,
+   "minutos": 82,
+   "snap_destino_m": 9,
+   "carreteras": [
+    "LU-530",
+    "LU-701",
+    "LU-703",
+    "AS-27"
+   ]
+  },
+  "ribadeo": {
+   "nombre": "Ribadeo",
+   "lat": 43.53616,
+   "lon": -7.04368,
+   "km": 42.1,
+   "minutos": 46,
+   "snap_destino_m": 9,
+   "carreteras": [
+    "N-642",
+    "AS-11",
+    "AS-27"
+   ]
+  }
+ }
+}

@@ -1,0 +1,105 @@
+/* Apartamentos Rurales Veredas · «Detrás del monte» · variables y base.
+   Contrato con Lugar 3D: estas variables las define la Web y Lugar SOLO las lee (--fondo, --superficie, --texto,
+   --texto-suave, --marca, --ardilla, --acento, --linea, --pizarra, --piedra, --madera, --anochecer, --letra-titular,
+   --letra-texto, --letra-cifras). #lugar es CLARA (el ocaso, rosa pálido): Lugar lee las mismas de texto que el resto.
+   La marca es SU LOGO Y SU CASA. Del logo (2025_04_LogoV1-08.png, medido): el verde del rótulo «Veredas» (#175427) y el
+   marrón de la ardilla (#412A17). De la casa (foto de portada gradada): la pizarra del tejado (115, 131, 151), la piedra
+   (126, 113, 102) y la madera de puertas y ventanas. Del anochecer (2025_10_contacto_veredas_santalla1, medido): el rosa
+   (#C272A2), el violeta (#926696) y la noche (#151227). El día va hacia la noche a lo largo de la página: cada sección pinta
+   su tramo de cielo (--cielo-*), pálido y siempre con la tinta oscura; solo el pie es de noche.
+   Contraste comprobado con scripts/paleta.mjs (WCAG y APCA). Ningún texto se apaga con opacidad. */
+:root {
+  /* el cielo a lo largo de la página (fondos de sección) */
+  --cielo-dia: #EDF3F3;
+  --cielo-mediodia: #F0F2EF;
+  --cielo-tarde: #F5EFEC;
+  --cielo-ocaso: #F5EAEC;
+  --cielo-rosa: #F2E7EE;
+  --cielo-lila: #ECE5F1;
+  --cielo-anochecer: #E5DEEE;
+  --noche: #151227;
+
+  --fondo: var(--cielo-dia);
+  --superficie: #FBFCFB;       /* fichas y cajas */
+  --texto: #16201B;            /* tinta: el verde del logo llevado casi a negro */
+  --texto-suave: #48534D;
+  --marca: #175427;            /* el verde del rótulo del logo, medido */
+  --ardilla: #412A17;          /* el marrón de la ardilla, medido: cifras grandes */
+  --acento: #175427;           /* botón principal (texto claro) */
+  --acento-fuerte: #0E3A1A;
+  --acento-texto: #1A5A2B;     /* enlaces */
+  --sobre-acento: #F6FAF6;
+  --foco: #175427;
+  --linea: #D3D9D6;
+  --linea-fuerte: #6E7873;
+  --pizarra: #46505E;          /* el tejado en escama (filetes, escamas; nunca texto pequeño) */
+  --pizarra-clara: #8393A6;
+  --piedra: #7E7164;
+  --madera: #6B4A2E;
+  --amarillo: #E3A33A;         /* el amarillo-naranja de sus interiores: solo un detalle (la temporada alta) */
+  --anochecer: #C272A2;        /* el rosa del anochecer */
+  --violeta: #6E4A86;          /* el violeta del anochecer, oscurecido para texto */
+
+  --letra-titular: "Funnel Display", "Funnel reserva", Arial, sans-serif;
+  --letra-texto: "Funnel Sans", "Funnel reserva", Arial, sans-serif;
+  --letra-cifras: "Funnel Display", "Funnel reserva", Arial, sans-serif;
+  --cabecera: 68px;
+  --margen: clamp(16px, 4vw, 56px);
+  --env: min(1240px, calc(100vw - 2 * var(--margen)));
+  --radio: 8px;                /* una sola escala para fotos, cajas, campos y botones */
+  --curva: cubic-bezier(.2, .8, .2, 1);
+  --muelle: cubic-bezier(.34, 1.4, .64, 1);
+  color-scheme: light;
+}
+/* el pie: la noche */
+.pie, .noche {
+  --fondo: #151227;
+  --superficie: #1F1B36;
+  --texto: #F3EEF8;
+  --texto-suave: #CBC2DA;
+  --marca: #9BD3A6;
+  --acento: #F3EEF8;
+  --acento-fuerte: #FFFFFF;
+  --acento-texto: #F4BCDB;
+  --sobre-acento: #151227;
+  --foco: #F4BCDB;
+  --linea: #3A3458;
+  --linea-fuerte: #6F6690;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body {
+  margin: 0; background: var(--cielo-dia); color: var(--texto);
+  font: 400 1.0625rem/1.6 var(--letra-texto);
+  font-feature-settings: "kern", "liga";
+  overflow-x: clip;
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+picture { display: block; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--letra-titular); font-weight: 700; line-height: 1.04; letter-spacing: -.015em; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--acento-texto); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { margin: 0; padding: 0; }
+b, strong { font-weight: 650; }
+.cifra { font-variant-numeric: tabular-nums lining-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.env { width: var(--env); margin-inline: auto; }
+[hidden] { display: none !important; }
+.ico { width: 24px; height: 24px; fill: currentColor; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* el foco del teclado: contorno de 2 px y, encima, la ESCAMA de pizarra (#foco-escama, la coloca main.js): recta arriba y
+   redonda abajo, como las del tejado (PLIEGO §5 bis) */
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; border-radius: var(--radio); }
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--texto); color: var(--fondo); padding: 10px 16px; border-radius: var(--radio); }
+.saltar:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}
