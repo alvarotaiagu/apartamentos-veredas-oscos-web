@@ -70,24 +70,24 @@ const fotosDe = (id) => [...FOTOS.values()].filter((f) => f.apto === id && f.est
 
 /* ---------- 1. la portada: el monte y la casa (capa de delante, el LCP) ----------
    Tres tramos de pantalla, con las MISMAS condiciones en el <picture>, en la precarga y en el CSS:
-   - MOVIL (vertical, 62:100 o más estrecho): el recorte «alto» (x de 200 a 1560), a 102vw.
-   - TABLETA (vertical, hasta 9:10): la capa entera a 150vw.  - APAISADO: la capa entera a 102vw.
+   - MOVIL (vertical, 62:100 o más estrecho): el recorte «alto» (x de 80 a 2000, la altura entera), a 105vw.
+   - TABLETA (vertical, hasta 9:10): la capa entera a 140vw.  - APAISADO: la capa entera a 102vw.
    El escáner de precarga no entiende svh ni min-resolution: solo vw (lección de Mirador del Oso). */
 const MOVIL = '(max-aspect-ratio: 62/100)', NO_MOVIL = '(min-aspect-ratio: 621/1000)';
-const SIZES_MONTE = '(max-aspect-ratio: 9/10) 150vw, 102vw';
+const SIZES_MONTE = '(max-aspect-ratio: 9/10) 140vw, 102vw';
 const setP = (n, ext) => CAPAS.capas[n].anchos.map((w) => `img/portada/${n}-${w}.${ext} ${w}w`).join(', ');
 function portadaMonte() {
   return `<picture class="portada__monte">` +
-    `<source type="image/avif" media="${MOVIL}" srcset="${setP('alto', 'avif')}" sizes="102vw">` +
-    `<source type="image/webp" media="${MOVIL}" srcset="${setP('alto', 'webp')}" sizes="102vw">` +
-    `<source type="image/jpeg" media="${MOVIL}" srcset="${setP('alto', 'jpg')}" sizes="102vw">` +
+    `<source type="image/avif" media="${MOVIL}" srcset="${setP('alto', 'avif')}" sizes="105vw">` +
+    `<source type="image/webp" media="${MOVIL}" srcset="${setP('alto', 'webp')}" sizes="105vw">` +
+    `<source type="image/jpeg" media="${MOVIL}" srcset="${setP('alto', 'jpg')}" sizes="105vw">` +
     `<source type="image/avif" srcset="${setP('monte', 'avif')}" sizes="${SIZES_MONTE}">` +
     `<source type="image/webp" srcset="${setP('monte', 'webp')}" sizes="${SIZES_MONTE}">` +
     `<img src="img/portada/monte-1440.jpg" srcset="${setP('monte', 'jpg')}" sizes="${SIZES_MONTE}" width="2560" height="1920" fetchpriority="high" decoding="async" elementtiming="portada" draggable="false" alt="La casa de Veredas desde arriba, junto a la barandilla del camino: una casa larga de piedra con tejado de pizarra en escama, y detrás el monte de bosque, de pinos en la cresta y robles con el ocre del otoño">` +
     `</picture>`;
 }
 const precargaPortada = () =>
-  `<link rel="preload" as="image" type="image/avif" fetchpriority="high" media="${MOVIL}" imagesrcset="${setP('alto', 'avif')}" imagesizes="102vw">
+  `<link rel="preload" as="image" type="image/avif" fetchpriority="high" media="${MOVIL}" imagesrcset="${setP('alto', 'avif')}" imagesizes="105vw">
 <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="${NO_MOVIL}" imagesrcset="${setP('monte', 'avif')}" imagesizes="${SIZES_MONTE}">`;
 
 /* ---------- 2. la casa ---------- */

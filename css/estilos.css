@@ -95,8 +95,8 @@
 /* ============ 1. portada «Detrás del monte» ============
    Las capas comparten el sistema de coordenadas de la foto (2560 × 1920) con el cielo alargado 760 px arriba: un LIENZO de
    2560 × 2680 (--s = px de pantalla por px de foto). Tres tramos, con las MISMAS condiciones que el <picture> y la precarga
-   (construir.mjs): apaisado (la loma entera, 102vw), tableta en vertical (150vw) y móvil (204vw: la ventana de x = 227 a
-   1532, sobre el pico). La escena enseña desde y = --ytop hasta abajo; el resto de la casa aparece al bajar. */
+   (construir.mjs): apaisado (la loma entera, 102vw), tableta y móvil en vertical (la ventana de x = 120 a
+   1960: el monte y la casa sin el coche; el móvil, con su recorte «alto»). La escena enseña desde y = --ytop hasta abajo; el resto de la casa aparece al bajar. */
 .portada {
   --l-w: 102vw; --s: calc(var(--l-w) / 2560); --l-x: -1vw; --l-y: calc(-460 * var(--s)); --esc-h: calc(2220 * var(--s));
   position: relative; --fondo: var(--cielo-dia); background: var(--cielo-dia);
@@ -126,7 +126,8 @@
 .portada .btn--marca:hover { background: #FFFFFF; }
 .portada .btn--claro { background: rgb(246 250 246 / .14); color: #F6FAF6; border-color: rgb(246 250 246 / .7); }
 @media (max-aspect-ratio: 9/10) {
-  .portada { --l-w: 150vw; --s: calc(var(--l-w) / 2560); --l-x: calc(-60 * var(--s)); --l-y: calc(-480 * var(--s)); --esc-h: calc(1680 * var(--s)); }
+  /* la ventana de x = 120 a 1960 (data/portada.json → alto_ventana): el monte, «Veredas» y la casa hasta el portal, sin el coche */
+  .portada { --l-w: calc(100vw * 2560 / 1840); --s: calc(var(--l-w) / 2560); --l-x: calc(-120 * var(--s)); --l-y: calc(-560 * var(--s)); --esc-h: max(calc(1700 * var(--s)), min(calc(2120 * var(--s)), calc(100svh - 250px))); }
   .portada__tit-ancho { display: none; } .portada__tit-alto { display: inline; }
   .portada__texto { position: static; transform: none; max-width: none; padding: 22px var(--margen) 34px; border: 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; color: var(--texto); }
   .portada__reserva { color: var(--texto-suave); }
@@ -134,9 +135,10 @@
   .portada .btn--claro { background: transparent; color: var(--texto); border-color: var(--linea-fuerte); }
 }
 @media (max-aspect-ratio: 62/100) {
-  /* en pantallas bajas la escena se recorta por abajo (el tejado) para que «Ver fechas» quepa en la primera pantalla */
-  .portada { --l-w: 204vw; --s: calc(var(--l-w) / 2560); --l-x: calc(-227.5 * var(--s)); --l-y: calc(-500 * var(--s)); --esc-h: max(calc(860 * var(--s)), min(calc(1610 * var(--s)), calc(100svh - 236px))); }
-  .portada__monte img { left: 7.8125%; width: 53.125%; height: 52.9851%; }
+  /* de y = -320 (cielo para la cabecera) al pie de la foto; en pantallas bajas se recorta por abajo para que «Ver fechas»
+     quepa en la primera pantalla, pero nunca por encima de y = 1530 (el tejado y la fila de ventanas se ven siempre) */
+  .portada { --l-y: calc(-440 * var(--s)); --esc-h: max(calc(1850 * var(--s)), min(calc(2240 * var(--s)), calc(100svh - 236px))); }
+  .portada__monte img { left: 3.125%; width: 75%; }
 }
 /* con movimiento: las letras ASOMAN por detrás del monte al llegar (CSS: se ve aunque falle el JS, con un retraso de
    seguridad; js/portada.js la adelanta en cuanto el monte está pintado) y, al bajar, se hunden (--hundir, de 0 a 1) */

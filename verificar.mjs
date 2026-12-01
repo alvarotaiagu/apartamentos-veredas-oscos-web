@@ -219,8 +219,8 @@ if (toca(2)) {
       const s = l.width / 2560;
       const src = (m.currentSrc || '').split('/').pop();
       const alto = /^alto-/.test(src);
-      // el monte, donde le toca en el lienzo: el entero desde (0, 760); el recorte del móvil desde (200, 760)
-      const espera = alto ? { x: l.left + 200 * s, y: l.top + 760 * s, w: 1360 * s } : { x: l.left, y: l.top + 760 * s, w: 2560 * s };
+      // el monte, donde le toca en el lienzo: el entero desde (0, 760); el recorte del móvil desde (80, 760)
+      const espera = alto ? { x: l.left + 80 * s, y: l.top + 760 * s, w: 1920 * s } : { x: l.left, y: l.top + 760 * s, w: 2560 * s };
       return {
         escena: [Math.round(e.width), Math.round(e.height)], tit: [Math.round(g.left), Math.round(g.top), Math.round(g.right), Math.round(g.bottom)], otra: Math.round(otra.width),
         src, alineado: Math.abs(mr.left - espera.x) < 1.5 && Math.abs(mr.top - espera.y) < 1.5 && Math.abs(mr.width - espera.w) < 1.5,

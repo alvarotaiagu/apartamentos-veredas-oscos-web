@@ -19,14 +19,15 @@
   },
   "alto": {
    "recorte": {
-    "left": 200,
+    "left": 80,
     "top": 0,
-    "width": 1360,
-    "height": 1420
+    "width": 1920,
+    "height": 1920
    },
    "anchos": [
     680,
     1020,
+    1150,
     1360
    ]
   }

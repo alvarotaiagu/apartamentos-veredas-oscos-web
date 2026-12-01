@@ -156,7 +156,7 @@ def elegir(nombre, x0s, anchos, hundires, sigmas, cabe=None):
 # «ancho»: el nombre a lo ancho de la loma (de x≈200 a x≈2350), en pantallas de 9:10 o más apaisadas
 ANCHO = elegir('ancho', range(160, 461, 50), range(2100, 1499, -50), [0.18, 0.22, 0.26], [80, 140, 200])
 # «alto»: la ventana del móvil vertical enseña de x=ALTO_X0 a ALTO_X0+ALTO_W (css --alto-x0, --alto-ancho)
-ALTO_X0, ALTO_W = 240, 1280
+ALTO_X0, ALTO_W = 120, 1840
 ALTO = elegir('alto', range(ALTO_X0 + 70, ALTO_X0 + 200, 20), range(ALTO_W - 140, 799, -30), [0.18, 0.22, 0.26], [80, 140, 200],
               cabe=lambda x0, a: x0 + a <= ALTO_X0 + ALTO_W - 60)
 

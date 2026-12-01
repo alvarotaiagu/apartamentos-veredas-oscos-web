@@ -3,8 +3,8 @@
 // Lee ref/raw/portada/monte.png (paso 1: el monte y la casa con el cielo transparente, 2560×1920) y escribe en img/portada/:
 //   monte-<ancho>.{avif,webp}       la capa de delante entera (pantallas apaisadas), con alfa
 //   monte-<ancho>.jpg               la misma, ya puesta sobre el cielo de día (por si el navegador no tiene WebP)
-//   alto-<ancho>.{avif,webp,jpg}    el recorte del móvil en vertical: x de 200 a 1560 y y de 0 a 1420 (lo único que se ve
-//                                   en vertical; así el móvil baja 4 veces menos)
+//   alto-<ancho>.{avif,webp,jpg}    el recorte del móvil en vertical: x de 80 a 2000 y la altura entera (la casa tiene que
+//                                   verse en el móvil; fuera el coche y el resto de la calle)
 // El cielo NO es foto: lo pinta el CSS (degradado en las mismas coordenadas, data/portada.json → css). La foto venía con
 // el cielo quemado en blanco; así se alarga hacia arriba lo que haga falta sin ampliar nada.
 // La portada es la ÚNICA foto que se sirve a pantalla completa. Escribe img/portada/portada.json.
@@ -57,6 +57,6 @@ async function exportar(nombre, recorte, anchos) {
 }
 await exportar('monte', { left: 0, top: 0, width: W, height: H }, [960, 1440, 1920, 2560]);
 const [ax, aw] = P.alto_ventana;
-await exportar('alto', { left: ax - 40, top: 0, width: aw + 80, height: 1420 }, [680, 1020, 1360]);   // 40 px de más a cada lado: el gesto mueve el monte
+await exportar('alto', { left: ax - 40, top: 0, width: aw + 80, height: H }, [680, 1020, 1150, 1360]);   // 40 px de más a cada lado: el gesto mueve el monte
 fs.writeFileSync(path.join(D, 'portada.json'), JSON.stringify(salida, null, 1));
 console.log('→ img/portada/');
